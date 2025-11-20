@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>J's Gallery</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #e6e6e6;
+      font-family: "Times New Roman", serif;
+    }
+
+    header {
+      text-align: center;
+      padding-top: 20px;
+    }
+
+    header h1 {
+      font-size: 72px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      margin: 0 25px;
+      font-size: 18px;
+      text-decoration: none;
+      color: #0000ee;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .top-section {
+      display: flex;
+      padding: 20px 15px 0 15px;
+    }
+
+    .top-text {
+      width: 50%;
+      font-size: 30px;
+      line-height: 1.3;
+      padding-right: 15px;
+    }
+
+    .top-text p {
+      margin-bottom: 15px;
+    }
+
+    .top-image {
+      width: 60%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .top-image img {
+      width: 100%;
+      max-width: 630px;
+      height: auto;
+      border: 1px solid #c9c9c9;
+    }
+
+    .gallery-section {
+      margin-top: 20px;
+    }
+
+    .gallery-row-1 {
+      display: flex;
+      width: 100%;
+    }
+
+    .gallery-row-1 .video-container,
+    .gallery-row-1 .image-right-tall {
+      width: 50%;
+    }
+
+    .video-container {
+      padding-left: 0;
+      padding-right: 5px;
+    }
+
+    .video-container video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .image-right-tall {
+      padding-left: 5px;
+      padding-right: 0;
+    }
+
+    .image-right-tall img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-row-2 {
+      display: flex;
+      width: 100%;
+    }
+
+    .gallery-row-2 .left-stack,
+    .gallery-row-2 .right-stack {
+      width: 50%;
+    }
+
+    .left-stack {
+      padding-right: 5px;
+    }
+
+    .right-stack {
+      padding-left: 5px;
+    }
+
+    .left-stack img,
+    .right-stack img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .left-stack img:first-child,
+    .right-stack img:first-child {
+      margin-bottom: 0;
+    }
+
+    .gallery-row-3 {
+      display: flex;
+      width: 100%;
+      margin-top: 0;
+    }
+
+    .gallery-row-3 .wide-left,
+    .gallery-row-3 .wide-right {
+      width: 50%;
+    }
+
+    .gallery-row-3 .wide-left {
+      padding-right: 5px;
+    }
+
+    .gallery-row-3 .wide-right {
+      padding-left: 5px;
+    }
+
+    .gallery-row-3 img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>J's Gallery</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Gallery</a>
+    </nav>
+  </header>
+
+  <section class="top-section">
+    <div class="top-text">
+      <p>Lorem ipsum odor amet, consectetur adipiscing elit. Praesent mollis adipiscing per id libero libero. Tempus pretium netus molestie scelerisque facilisis tristique volutpat ultricies. Nostra ligula ac pulvinar rutrum non rhoncus mauris facilisi. Quisque maximus commodo sollicitudin, montes congue imperdiet. Est malesuada vivamus vestibulum ante aenean class. Per integer aptent ullamcorper sagittis posuere dignissim morbi scelerisque. Fringilla primis sagittis lorem erat integer; vulputate nullam. Porta purus habitant id fermentum nec ex, proin mauris sem.</p>
+      <p>Lectus ultrices nibh lobortis tempus facilisis sit conubia taciti. Non torquent amet nibh elit ante fermentum praesent cras. Et suspendisse egestas eros erat aptent sollicitudin. Nulla tortor purus posuere auctor himenaeos malesuada. Turpis phasellus enim venenatis aliquam pellentesque senectus, id ultrices. Praesent tellus consequat phasellus cubilia mattis mauris natoque litora. Fringilla cursus montes inceptos nec venenatis platea.</p>
+    </div>
+
+    <div class="top-image">
+      <img src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\COW.jpg" alt="Highland cow on beach">
+    </div>
+  </section>
+
+  <section class="gallery-section">
+
+    <div class="gallery-row-1">
+      <div class="video-container">
+        <video controls poster="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\video.mp4">
+          <source src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\video.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="image-right-tall">
+        <img src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\img4598.jpg" alt="Foggy highway at night">
+      </div>
+    </div>
+
+    <div class="gallery-row-2">
+      <div class="left-stack">
+        <img src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\img4532.jpg" alt="Vintage camera">
+      </div>
+      <div class="right-stack">
+        <img src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\photo_2018_02_01.jpg" alt="Snowy mountains with trees">
+      </div>
+    </div>
+
+    <div class="gallery-row-3">
+      <div class="wide-left">
+        <img src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\photo_2018_02_31.jpg" alt="Hilly landscape">
+      </div>
+      <div class="wide-right">
+        <img src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\johns car jpg.jpg" alt="Old building and cars">
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>
